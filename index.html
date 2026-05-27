@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>海攀证书 — 专业证书查询与验证平台</title>
+  <meta name="description" content="海攀证书提供专业证书办理与在线验证服务。学历证书、职业资格证书、技能等级证书，正规渠道、官网可查。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#35777;</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ========== Navigation ========== -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">证</span>
+      海攀证书
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="services.html">服务介绍</a></li>
+      <li><a href="about.html">关于我们</a></li>
+      <li><a href="contact.html">联系我们</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ========== Hero ========== -->
+<section class="hero">
+  <div class="hero-orb"></div>
+  <div class="hero-orb"></div>
+  <div class="hero-orb"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <span class="hero-badge">
+      <span class="dot"></span> 专业认证 · 权威可信
+    </span>
+    <h1>专业证书<span>认证与查询</span>平台</h1>
+    <p>海攀证书致力于为个人和机构提供权威、高效的证书认证与查询服务。所有证书正规备案，支持在线验证真伪。</p>
+    <div class="hero-buttons">
+      <a href="#verify" class="btn btn-primary">验证证书</a>
+      <a href="services.html" class="btn btn-outline-light">了解服务</a>
+    </div>
+    <div class="hero-verify">
+      <span>快速查验证书</span>
+      <input type="text" id="quickVerifyInput" placeholder="输入证书编号，如 CERT-2025-001">
+      <button class="btn btn-primary" id="quickVerifyBtn">立即查验</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Stats Bar ========== -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-item">
+        <span class="stat-number">5000+</span>
+        <span class="stat-label">已颁发证书</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">98.6%</span>
+        <span class="stat-label">客户满意度</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">15年</span>
+        <span class="stat-label">行业经验</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">30+</span>
+        <span class="stat-label">证书种类</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== Certificate Showcase ========== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="subtitle">证书展示</span>
+      <h2>权威认证证书</h2>
+      <p>以下是近期颁发的部分认证证书，每份证书均可在本平台验证真伪</p>
+    </div>
+    <div class="cert-grid">
+      <!-- 由 JS 动态渲染 -->
+    </div>
+  </div>
+</section>
+
+<!-- ========== Verify Section ========== -->
+<section class="section" id="verify" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-header">
+      <span class="subtitle">在线验证</span>
+      <h2>证书真伪查询</h2>
+      <p>输入证书编号，立即验证证书的真实性和有效性</p>
+    </div>
+    <div class="verify-section-full">
+      <h3>证书编号验证</h3>
+      <p class="verify-desc">请输入您所持证书上的唯一编号进行查询</p>
+      <div class="verify-input-group">
+        <input type="text" id="verifyCertInput" placeholder="例如：CERT-2025-001">
+        <button class="btn btn-primary" id="verifyCertBtn">验证证书</button>
+      </div>
+      <div class="verify-result" id="verifyResult" style="display:none;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Trust Section ========== -->
+<section class="section trust-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="subtitle">为什么选择我们</span>
+      <h2>专业可信赖</h2>
+      <p>四大核心优势，打造值得信赖的证书认证平台</p>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-card">
+        <div class="trust-icon">&#128274;</div>
+        <h4>权威认证</h4>
+        <p>所有证书均通过正规渠道办理，官网终身可查，真实有效。</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-icon">&#9889;</div>
+        <h4>高效办理</h4>
+        <p>优化流程、加急通道，最快7个工作日完成证书办理。</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-icon">&#128101;</div>
+        <h4>专业团队</h4>
+        <p>15年行业经验，一对一顾问服务，全程跟踪指导。</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-icon">&#127775;</div>
+        <h4>售后保障</h4>
+        <p>证书到手后持续服务，问题免费补办，无后顾之忧。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="cta-section">
+  <div class="container">
+    <h2>需要办理专业证书？</h2>
+    <p>立即联系我们的专业顾问，获取一对一免费咨询和个性化方案</p>
+    <a href="contact.html" class="btn btn-primary btn-lg">免费咨询</a>
+  </div>
+</section>
+
+<!-- ========== Footer ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>海攀证书</h4>
+        <p>专注学历与职业资格类证书办理服务15年。以专业和诚信服务每一位客户，正规渠道、真实有效、售后无忧。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速链接</h4>
+        <a href="index.html">首页</a>
+        <a href="services.html">服务介绍</a>
+        <a href="about.html">关于我们</a>
+        <a href="contact.html">联系我们</a>
+      </div>
+      <div class="footer-col">
+        <h4>热门服务</h4>
+        <a href="services.html">学历证书</a>
+        <a href="services.html">职业资格证书</a>
+        <a href="services.html">技能等级证书</a>
+        <a href="services.html">职称证书</a>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <p>电话：15888593923</p>
+        <p>微信：zhengdazhengshu</p>
+        <p>邮箱：service@zhengda.com</p>
+        <p>地址：北京市朝阳区建国路88号</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 海攀证书 版权所有 | 专业证书认证与查询平台</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== Float Buttons ========== -->
+<div class="float-buttons">
+  <a href="contact.html" class="float-btn float-btn-cs" title="在线咨询">&#128172;</a>
+  <button class="float-btn float-btn-top" title="回到顶部">&#9650;</button>
+</div>
+
+<!-- ========== Certificate Detail Modal ========== -->
+<div class="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" title="关闭">&times;</button>
+    <div class="modal-cert-header">
+      <span class="modal-cert-icon">&#127891;</span>
+      <h2>证书名称</h2>
+      <span class="modal-cert-id">证书编号：---</span>
+    </div>
+    <div class="modal-cert-body">
+      <div class="detail-row">
+        <div class="detail-item">
+          <span class="detail-label">获得者</span>
+          <span class="detail-value" id="modal-recipient">---</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">颁发日期</span>
+          <span class="detail-value" id="modal-date">---</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">证书等级</span>
+          <span class="detail-value" id="modal-level">---</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">颁发机构</span>
+          <span class="detail-value" id="modal-issuer">---</span>
+        </div>
+      </div>
+      <div class="verify-section">
+        <div class="verify-status valid">&#10003; 验证通过</div>
+        <p class="verify-desc">此证书经海攀证书平台认证，真实有效，可官网查询</p>
+      </div>
+      <div class="seal-area">
+        <div class="seal">海攀认证<br>官网可查</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
